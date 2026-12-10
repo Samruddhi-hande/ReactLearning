@@ -1,0 +1,17 @@
+
+body{
+    background-color: rgb(100, 100, 209);
+}
+div{
+    height: 200px;
+    width: 300px;
+    background-color: aliceblue;
+}
+.sam{
+    background-color: pink;
+    height: 200px;
+    width: 500px;
+}
+.sam h1{
+    color: black;
+}

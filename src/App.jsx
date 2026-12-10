@@ -1,19 +1,20 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+ import './App.css';
+import Navbar from './components/Navbar.jsx';
+import Footer from './components/Footer.jsx';
+import Herosection from './components/herosection.jsx';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-    <section>
-      <h1>Hiii</h1>
-    </section>
+      <Navbar />
+      <div> hii </div>
+      <Footer />
+       <div> hii </div>
+       <Footer />
+      <Herosection /> 
+      <div> hii </div>
     </>
-  )
+  );    
 }
 
-export default App
+export default App;
