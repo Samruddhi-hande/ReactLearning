@@ -181,4 +181,47 @@
     right: 0;
     border-right-color: var(--border);
   }
+}
+.profile{
+  display: flex;
+  
 } */
+body{
+  padding: 30px;
+  margin: 30px;
+  background-color: whitesmoke  ;
+}
+
+.parent{
+  gap:10px;
+  display: grid;
+  gap: 10px;
+  background-color: white;
+  border-radius: 10px;
+  height: 500px;
+  width: 350px;
+  grid-template-columns: fr 1fr;
+}
+.companylogo{
+  background-color: rgb(51, 107, 156);
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  margin: 20px;
+}
+.companylogo img{
+  border-radius: 50%;
+  height: 50px;
+  width: 50px;
+}
+.savebutton{
+  background-color: rgb(219, 126, 4);
+  height: 200px;
+  border: 2px solid rebeccapurple;
+}
+.midsection{
+  background-color: beige;
+}
+.bottomsection{
+  background-color: bisque;
+}
